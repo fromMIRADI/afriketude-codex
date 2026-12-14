@@ -1,0 +1,2 @@
+## Archive de référence à ajouter
+Déposer ici Afrique Etudes - Code frontend du parcours etudiant.zip après contrôle des secrets, données personnelles, droits et taille. Si GitHub refuse la taille, fournir une version source nettoyée ou un accès approuvé ; ne pas supposer que Codex peut récupérer un lien privé. Voir ../../docs/student-frontend-reference.md. Ne pas committer l'extraction temporaire.
