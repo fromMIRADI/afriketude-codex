@@ -1,0 +1,2 @@
+# Contrats API — brouillons
+Les deux fichiers OpenAPI sont des inventaires structurés, pas des contrats complets. Avant P1 : définir DTO, schémas de réponses, pagination, codes HTTP de création, authentification/cookies ou bearer, validation, permissions par opération, idempotency-key, révision, exemples et tests de contrat. Le bearer est une proposition. Aucun client définitif ne doit être généré avant approbation. Les deux API sont séparées et les audiences ne sont pas interchangeables.

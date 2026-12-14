@@ -1,0 +1,2 @@
+# Registre des décisions
+Validé : séparation des quatre applications, PostgreSQL commune, stack imposée, contrôle humain, orientation gratuite. À valider : framework Node, ORM, TypeScript, schémas SQL, codes machine, contrats API, fournisseur IA, paiement, prix, stockage, emails, Notion, mineurs et conservation, fréquence relances. 1000 XOF est un tarif de test uniquement. Pour chaque décision : ID, date, auteur, contexte, options, décision, impact, version, approbateur. Aucun agent ne tranche seul une décision transverse.
